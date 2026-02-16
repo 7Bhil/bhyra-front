@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Réactivité - Bhyra Docs</title>
+    <link rel="stylesheet" href="/style.css">
+    <script src="/bhyra.js"></script>
+</head>
+<body>
+    <nav class="sidebar">
+        <a href="/" class="brand">⚡️ Bhyra Docs</a>
+        <a href="/" class="nav-link">Accueil</a>
+        <a href="/installation" class="nav-link">Installation</a>
+        <a href="/backend" class="nav-link">Backend (Serveur)</a>
+        <a href="/reactivite" class="nav-link active">Frontend (Réactif)</a>
+    </nav>
+
+    <main class="content">
+        <h1>Frontend Réactif (La Magie ✨)</h1>
+        <p>Bhyra v2 rend vos pages vivantes. Plus besoin de manipuler le DOM à la main.</p>
+
+        <h2>Concept</h2>
+        <ol>
+            <li>Déclarez vos <code>donnees()</code>.</li>
+            <li>Liez-les au HTML avec <code>b-texte</code>.</li>
+            <li>Modifiez les données, l'écran change tout seul !</li>
+        </ol>
+
+        <h2>Exemple Interactif</h2>
+        <div style="border: 2px dashed #6c5ce7; padding: 20px; border-radius: 10px; background: white;">
+            <h3>Compteur : <span b-texte="local.compte">0</span></h3>
+            <button b-click="plus()" style="background: #6c5ce7; color: white; border: none; padding: 5px 10px; cursor: pointer;">+ Augmenter</button>
+            <p b-visible="local.grand" style="color: red; font-weight: bold;">C'est grand (>5) !</p>
+        </div>
+
+        <h3>Le Code :</h3>
+        <pre><code>&lt;!-- HTML --&gt;
+&lt;span b-texte="local.compte"&gt;&lt;/span&gt;
+&lt;button b-click="plus()"&gt;+&lt;/button&gt;
+&lt;p b-visible="local.grand"&gt;Wow !&lt;/p&gt;
+
+&lt;!-- Bhilal --&gt;
+soit local = donnees({ compte: 0, grand: faux })
+
+fonction plus() {
+    local.compte = local.compte + 1
+    si (local.compte > 5) { local.grand = vrai }
+}</code></pre>
+
+    </main>
+
+    <!-- Script de démonstration live -->
+    <script type="text/bhilal">
+        soit local = donnees({ 
+            compte: 0, 
+            grand: faux 
+        })
+
+        fonction plus() {
+            local.compte = local.compte + 1
+            si (local.compte > 5) {
+                local.grand = vrai
+            }
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+# Logique Frontend partagée
+soit app = donnees({
+    pageActuelle: window.location.pathname
+})
+
+fonction nav(url) {
+    window.location.href = url
+}

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>bhyra_docs - Bhyra App</title>
+    <link rel="stylesheet" href="/style.css">
+    <script src="/bhyra.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Bienvenue sur bhyra_docs 🚀</h1>
+        <p>Propulsé par <span class="highlight">Bhyra Framework</span></p>
+        
+        <div class="card">
+            <button id="btn-action">Clique-moi !</button>
+            <p id="feedback"></p>
+        </div>
+        
+        <footer>
+            Modifiez <code class="path">backend/server.bh</code> ou <code class="path">frontend/index.html</code>
+        </footer>
+    </div>
+
+    <!-- Logique Client en Bhilal -->
+    <script type="text/bhilal">
+        soit btn = selectionne('#btn-action')
+        soit feedback = selectionne('#feedback')
+        soit compte = 0
+
+        ecouter(btn, 'click', fonction() {
+            compte = compte + 1
+            contenu(feedback, 'Bravo ! Tu as cliqué ' + compte + ' fois.')
+            css(feedback, 'color', '#6c5ce7')
+            css(feedback, 'font-weight', 'bold')
+        })
+    </script>
+</body>
+</html>

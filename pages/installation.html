@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Installation - Bhyra Docs</title>
+    <link rel="stylesheet" href="/style.css">
+    <script src="/bhyra.js"></script>
+</head>
+<body>
+    <nav class="sidebar">
+        <a href="/" class="brand">⚡️ Bhyra Docs</a>
+        <a href="/" class="nav-link">Accueil</a>
+        <a href="/installation" class="nav-link active">Installation</a>
+        <a href="/backend" class="nav-link">Backend (Serveur)</a>
+        <a href="/reactivite" class="nav-link">Frontend (Réactif)</a>
+    </nav>
+
+    <main class="content">
+        <h1>Installation</h1>
+        <p>Bhyra s'installe via NPM. C'est la seule dépendance dont vous avez besoin.</p>
+
+        <h2>1. Installer Bhilal & Bhyra</h2>
+        <pre><code>npm install -g bhilal</code></pre>
+
+        <h2>2. Créer un nouvea projet</h2>
+        <p>Utilisez la commande magique pour générer une architecture complète :</p>
+        <pre><code>bhilal bhyra init mon-super-projet</code></pre>
+        
+        <p>Cela va créer :</p>
+        <ul>
+            <li><code>backend/server.bh</code> : Votre code serveur.</li>
+            <li><code>frontend/</code> : Vos pages web.</li>
+        </ul>
+
+        <h2>3. Lancer</h2>
+        <pre><code>cd mon-super-projet
+bhilal bhyra</code></pre>
+
+        <a href="/backend" class="hero-btn">Comprendre le Backend →</a>
+    </main>
+</body>
+</html>

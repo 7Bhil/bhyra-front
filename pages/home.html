@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Documentation Bhyra</title>
+    <link rel="stylesheet" href="/style.css">
+    <script src="/bhyra.js"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="sidebar">
+        <a href="/" class="brand">⚡️ Bhyra Docs</a>
+        <a href="/" class="nav-link active">Accueil</a>
+        <a href="/installation" class="nav-link">Installation</a>
+        <a href="/backend" class="nav-link">Backend (Serveur)</a>
+        <a href="/reactivite" class="nav-link">Frontend (Réactif)</a>
+    </nav>
+
+    <!-- Contenu -->
+    <main class="content">
+        <h1>Bienvenue sur Bhyra ⚡️</h1>
+        <p>Le premier framework web fullstack où tout se fait en <strong>Bhilal</strong>.</p>
+        
+        <div style="background: #eef2ff; padding: 20px; border-radius: 10px; border-left: 5px solid #6c5ce7;">
+            <h3>Pourquoi Bhyra ?</h3>
+            <ul>
+                <li><strong>Tout-en-un</strong> : Backend + Frontend dans le même langage.</li>
+                <li><strong>Zéro Config</strong> : Pas de Webpack, Babel ou Vite à configurer.</li>
+                <li><strong>Réactif</strong> : Mises à jour du DOM automatiques (comme Vue.js).</li>
+            </ul>
+        </div>
+
+        <h2>Exemple Rapide</h2>
+        <pre><code># Backend (serveur.bh)
+soit srv = creer_serveur()
+srv.route("GET", "/", fonction(req, res) {
+    res.rendre("index.html")
+})
+srv.ecouter(3000)</code></pre>
+
+        <a href="/installation" class="hero-btn">Commencer le Tutoriel →</a>
+    </main>
+
+    <!-- Script de logique partagée -->
+    <script type="text/bhilal" src="/script.js"></script>
+</body>
+</html>
